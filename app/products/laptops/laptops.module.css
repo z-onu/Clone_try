@@ -1,0 +1,140 @@
+/* Laptops page module - use camelCase class names for CSS modules */
+
+.laptopsPage {
+  width: 100%;
+  background-color: #000;
+  color: #fff;
+}
+
+.heroSection {
+  width: 100%;
+  height: 80vh;
+  background-color: #0c0c0c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroContent {
+  text-align: center;
+}
+
+.heroImage {
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 900px;
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+}
+
+.laptopCategories {
+  padding: 4rem 2rem;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #fff;
+}
+
+.categoryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+.categoryCard {
+  background-color: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.2s ease;
+}
+
+.categoryCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.categoryImage {
+  width: 100%;
+  height: 200px;
+  background-color: #2a2a2a;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+}
+
+.filterSection {
+  padding: 2rem;
+  background-color: #0c0c0c;
+}
+
+.filterGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.filterSelect {
+  padding: 0.6rem 0.8rem;
+  background-color: #1a1a1a;
+  color: #fff;
+  border: 1px solid #333;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.hotProducts {
+  padding: 4rem 2rem;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+.productCard {
+  background-color: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.2s ease;
+}
+
+.productCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.55);
+}
+
+.productImage {
+  width: 100%;
+  height: 200px;
+  background-color: #2a2a2a;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+}
+
+.price {
+  color: #ff3b30;
+  font-weight: 700;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.relatedArticles {
+  padding: 4rem 2rem;
+}
+
+.articlesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 2rem 0;
+}
